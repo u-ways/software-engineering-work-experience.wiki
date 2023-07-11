@@ -50,14 +50,14 @@ complete.
 
 ### The Kanban Board
 
-![Agile - Kanban Board.png](agile_kanban_board.png)
-
 What goes well with Agile? A Kanban board! A Kanban board is a visual workflow tool that enables you to optimize the flow.
 Kanban boards use cards, columns, and continuous improvement to help technology and service teams commit to the right amount
 of work, and get it done!
 
 Here is a video that explains the Kanban board in more detail:
 - [What is Kanban? - Agile Coach (2019)](https://www.youtube.com/watch?v=iVaFVa7HYj4)
+
+![Agile - Kanban Board.png](agile_kanban_board.png)
 
 For further details, please read: [What is a kanban board?](https://www.atlassian.com/agile/kanban/boards)
 
