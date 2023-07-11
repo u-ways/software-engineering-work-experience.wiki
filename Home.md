@@ -270,7 +270,7 @@ If you have any questions, please don't hesitate to ask us. We're here to help!
 
 ## The Solution
 
-The solution to the challenge will be shared here next week. We will also share our thought process, 
+A sample solution to the challenge will be shared at the end of the session. We will also share our thought process, 
 and how we approached the challenge.
 
 ___
