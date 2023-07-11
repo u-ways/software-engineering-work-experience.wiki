@@ -67,8 +67,7 @@ If your received request has the `Mobile` or `Landline` products, you need to:
 If your received request that has both `Internet` or `TV` products, and `Mobile` or `Landline` products, you need to:
 - Print a message that says: `Routing to Broadband & Telecom departments!`
 
-You need to implement the `solution` function in the `FirmamentLevel1` file. It takes an object named `Request` as an argument,
-and it returns `Unit` (nothing). The request object has the same structure as the one outlined in the requirements.
+You need to apply your solution inside the `challenge1` function in the `challenge1` file. It takes an object named `Request` as an argument which has the same structure as the one outlined in the requirements.
 
 ### Level 2: Validation Logic (No products Requested)
 
@@ -79,13 +78,8 @@ TASK: You need to validate the request data by checking that at least one produc
 
 If no product is requested, you need to:
 - Print an error message that says: `No products requested!`
-- Return `false` (Boolean)
 
-If at least one product is requested, you need to:
-- Return `true` (Boolean)
-
-You need to implement the `solution` function in the `FirmamentLevel2` file. It takes an object named `Request` as an argument,
-and it returns `true` or `false` (`Boolean`). The request object has the same structure as the one outlined in the requirements.
+You need to apply your solution inside the `challenge2` function in the `challenge2` file. It takes an object named `Request` as an argument which has the same structure as the one outlined in the requirements.
 
 ### Level 3: Validation Logic (Mandatory Fields & Data Types)
 
@@ -97,13 +91,8 @@ TASK: You need to validate the request data by checking that the mandatory field
 
 If any mandatory field is empty, you need to:
 - Print an error message that says: `A mandatory field is missing!`
-- Return `false` (Boolean)
 
-If the mandatory fields are present, you need to:
-- Return `true` (Boolean)
-
-You need to implement the `solution` function in the `FirmamentLevel3` file. It takes an object named `Request` as an argument,
-and it returns `true` or `false` (`Boolean`). The request object has the same structure as the one outlined in the requirements.
+You need to apply your solution inside the `challenge3` function in the `challenge3` file. It takes an object named `Request` as an argument which has the same structure as the one outlined in the requirements.
 
 ### Level 4: Transformation Logic (Product Codes)
 
@@ -132,8 +121,7 @@ Internet product code: F_004
 Mobile product code: F_002
 ``` 
 
-You need to implement the `solution` function in the `FirmamentLevel4` file. It takes an object named `Request` as an argument,
-and it returns `true` or `false` (`Boolean`). The request object has the same structure as the one outlined in the requirements.
+You need to apply your solution inside the `challenge4` function in the `challenge4` file. It takes an object named `Request` as an argument which has the same structure as the one outlined in the requirements.
 
 ### Level 5: No Data Structure! (It's just a List of strings!) 
 
@@ -162,7 +150,8 @@ So a concrete example would be:
 
 Can you still solve level 1 till 4 with this new data structure?
 
-You need to implement the `solution` function in the `FirmamentLevel5` file. It takes a List of Strings named `Request` as an argument,
-and it returns `true` or `false` (`Boolean`). The request object has the same structure as the one outlined in this task.
+You need to apply your solution inside the `challenge5` function in the `challenge5` file. It takes a List of Strings named `Request` as an argument which has the same structure as in this task.
+
+HINT: You can still use the existing Request.
 
 ___
