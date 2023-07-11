@@ -36,8 +36,7 @@ of values and principles that guide the Agile approach to software development.
 
 ### Agile and Waterfall project management
 
-For starters, have a look at the difference between [Agile and Waterfall project management](https://www.atlassian.com/agile/project-management/project-management-intro)
-Then, it would be helpful to learn about Stories and epics:
+For starters, have a look at the difference between [Agile and Waterfall project management](https://www.atlassian.com/agile/project-management/project-management-intro). Then, it would be helpful to learn about Stories and epics:
 
 - [**Stories**](https://www.atlassian.com/agile/project-management/user-stories), also called “user stories,” are short requirements or requests written from the perspective of an end user.
 - [**Epics**](https://www.atlassian.com/agile/project-management/epics) are large bodies of work that can be broken down into a number of smaller tasks (called stories).
