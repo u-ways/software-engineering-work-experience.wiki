@@ -252,7 +252,7 @@ to automate their manual ordering processes to improve their efficiency.
 You're tasked to work on the server-side logic of the project. The piece of logic to develop is responsible for 
 processing orders and sending them to the appropriate teams for fulfilment. 
 
-The challenge details can be found here: [Challenge - The Firmament Project](https://github.com/u-ways/software-engineering-workexperience/wiki/challenge_the_firmament_project)
+The challenge details can be found here: [Challenge - The Firmament Project](https://github.com/u-ways/software-engineering-workexperience/blob/main/docs/challenge_-_the_firmament_project.md)
 
 Given your acquired knowledge of Agile, SDLC, and XP, you should try to:
 - Create an epic, stories, and story tasks out of the project requirements document.
